@@ -3,6 +3,8 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/epodonios/V2ray-config
 #profile-web-page-url: https://github.com/epodonios/V2ray-config
+vless://6e9bf2c2-2531-4ac1-9cc3-d181b7f57008@196.240.125.29:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b18d7ee.sirius.com.de#@FarazV2ray
+vless://6e9bf2c2-2531-4ac1-9cc3-d181b7f57008@196.240.125.29:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b18d7ee.sirius.com.de#@NexGozar | 8
 vless://6e9bf2c2-2531-4ac1-9cc3-d181b7f57008@196.240.125.29:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b18d7ee.sirius.com.de#Channel : @Daily_Configs
 vless://6e9bf2c2-2531-4ac1-9cc3-d181b7f57008@196.240.125.29:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b18d7ee.sirius.com.de#🎗️TEHRANARGO@
 vless://6e9bf2c2-2531-4ac1-9cc3-d181b7f57008@196.240.125.29:8443?sni=api-v1-6b18d7ee.sirius.com.de&alpn=h2&flow=xtls-rprx-vision&fp=chrome&security=tls#🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱
@@ -251,5 +253,3 @@ vless://7f57d740-1731-4b66-8164-c7188903b3f2@badboy.msi-tech.ir:2083?path=/d3700
 vless://7f57d740-1731-4b66-8164-c7188903b3f2@badboy.msi-tech.ir:2087?mode=auto&path=/38aac6ada9dc0eefd99bc8a0bc7053bd/&security=tls&alpn=h2&encryption=none&extra={"mode":"auto"}&insecure=0&host=badboy.msi-tech.ir&type=xhttp&allowInsecure=0&sni=badboy.msi-tech.ir#🇮🇷IR-🚀@VPNine1
 vless://7f57d740-1731-4b66-8164-c7188903b3f2@badboy.msi-tech.ir:2443?security=tls&alpn=h2&encryption=none&insecure=0&type=grpc&serviceName=svcb2f74c523a59d4ffc5a90829&allowInsecure=0&sni=badboy.msi-tech.ir#🇮🇷IR-🚀@VPNine1
 vless://7f57d740-1731-4b66-8164-c7188903b3f2@badboy.msi-tech.ir:2443?security=tls&alpn=h2&encryption=none&insecure=0&type=grpc&serviceName=svcb2f74c523a59d4ffc5a90829&allowInsecure=0&sni=badboy.msi-tech.ir#🔵@chillguy_vpn
-vless://7f57d740-1731-4b66-8164-c7188903b3f2@badboy.msi-tech.ir:3443?security=reality&encryption=none&pbk=HbL5qEYyhn48ttzVOlL1gELWtHJSvVDLCE1I93NBhV0&fp=chrome&spx=/a8acea26f8c32fe&type=grpc&serviceName=svc40ba33ec2a05dd332a9d6c62&sni=www.microsoft.com&sid=6914191c3cce943a#🇮🇷IR-🚀@VPNine1
-vless://7f57d740-1731-4b66-8164-c7188903b3f2@badboy.msi-tech.ir:3443?security=reality&encryption=none&pbk=HbL5qEYyhn48ttzVOlL1gELWtHJSvVDLCE1I93NBhV0&fp=chrome&spx=/a8acea26f8c32fe&type=grpc&serviceName=svc40ba33ec2a05dd332a9d6c62&sni=www.microsoft.com&sid=6914191c3cce943a#🔵@chillguy_vpn
