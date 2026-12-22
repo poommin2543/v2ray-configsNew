@@ -3,8 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/epodonios/V2ray-config
 #profile-web-page-url: https://github.com/epodonios/V2ray-config
-vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@ipfaast2.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/&security=tls&encryption=none&insecure=0&host=zrtgepon22qq.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#VEGAAS_VPN
-vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@ipfaast3.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/&security=tls&encryption=none&insecure=0&host=bqae5x9t68mu.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@bored_vpn
 vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@ipfaast3.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/&security=tls&encryption=none&insecure=0&host=bqae5x9t68mu.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#VEGAAS_VPN
 vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@ipfaast3.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/&security=tls&encryption=none&insecure=0&host=drau0gfgsqdn.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#VEGAAS_VPN
 vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@ipfaast3.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/&security=tls&encryption=none&insecure=0&host=sinq7dz0gnp6.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@bored_vpn
@@ -253,3 +251,5 @@ vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?allowInsecure=1
 vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?allowInsecure=1&alpn=http/1.1&encryption=none&fp=chrome&host=s4.ir-learn.com&path=/Cpanel/api/logs/key=65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#🔸63@oneclickvpnkeys
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?flow=&type=tcp&headerType=none&security=tls&sni=hy.cksurge.ir&fp=chrome#@NOFILTERING2
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#@NexGozar | 9
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&insecure=0&host=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#[19604] - Telegram : @configraygan
